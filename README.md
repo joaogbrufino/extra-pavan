@@ -1,16 +1,41 @@
-# katana
 
-A new Flutter project.
+<p align="center">
+  <img src="https://www.unirv.edu.br/icones2023/logo_24.png" alt="Logo UniRV"/>
+</p>
 
-## Getting Started
+<h1 align="center">
+ Desafio Flutter #1
+</h1>
 
-This project is a starting point for a Flutter application.
+**Disciplina:** Desenvolvimento Mobile 
+**Curso:** Engenharia de Software  
+**Instituição:** Universidade de Rio Verde  
+**Professor(a):** Gabriel Pavan 
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Resumo
+
+Este repositório contém um aplicativo desenvolvido em **Flutter** com a linguagem **Dart**, elaborado no contexto de aprender como navegar por abas e gerenciar os dados de cada seção. O objetivo é demonstrar o uso de interfaces com **abas** (`TabBar` / `TabBarView`), **navegação inferior** (`BottomNavigationBar`) e **estado local** (`StatefulWidget` / `setState`) em uma estrutura de telas aninhadas.
+
+## Objetivos
+
+- **Geral:** Implementar uma interface mobile multiplataforma com Flutter, organizando a navegação por abas e por seções.
+- **Específicos:**
+  - Utilizar `TabController` e `TabBar` na tela inicial;
+  - Empregar `BottomNavigationBar` em um painel dedicado (aba Profile);
+  - Controlar transição entre lista/resumo e tela de detalhes na seção “João” mediante estado local.
+
+## Stack e requisitos
+
+- **Dart** (SDK declarado no projeto: ^3.10.8)
+- **Flutter**
+- Dependências principais: `cupertino_icons`; análise estática com `flutter_lints` (desenvolvimento)
+
+
+**Execução:**
+
+```bash
+flutter pub get
+flutter run
